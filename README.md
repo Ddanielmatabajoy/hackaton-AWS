@@ -213,5 +213,3 @@ Capturas de la app con datos de prueba (mora, 45 kilos, oferta de $3.000):
 ![Decisión y respuesta lista para el comprador](capturas/decision.png)
 ![Mapa de widgets conectados de la Flow](capturas/flujo.png)
 
-## Siguiente paso
-Conectar la app con datos históricos de precios del Mercacentro de Tuluá (por ejemplo, con Athena sobre los reportes públicos de precios agrícolas) para que el productor compare su precio objetivo con precios reales y fechados, en vez de depender solo de los costos que escribe.
