@@ -8,7 +8,7 @@ Esteban Lozano Jaramillo — CH 476
 Daniel Esteban Matabajoy Romero — CH 692
 
 ## App en PartyRock
-[COMPLETAR: URL pública copiada al compartir la app, con "Cualquiera con el enlace"]
+(https://partyrock.aws/u/lozano/WNlb8vRiKcB5/Precio-Justo-Tulua-para-Agricultores)
 
 ## Problema
 En Tuluá y sus corregimientos, muchos campesinos venden su cosecha (mora, café, cacao, plátano) sin saber con exactitud cuánto les costó producirla por kilo. Sin ese dato, aceptan el precio que les ofrece el intermediario y a veces venden por debajo de su costo. Además, no tienen tiempo ni herramientas para redactar anuncios de venta ni para agrupar entregas y ahorrar transporte.
